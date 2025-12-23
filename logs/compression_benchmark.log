@@ -1,0 +1,72 @@
+2025-11-13 20:08:39,743 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:08:39,759 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-11-13 20:08:39,776 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-11-13 20:08:39,787 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-11-13 20:08:39,791 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:08:39,796 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-11-13 20:08:39,797 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-11-13 20:08:40,459 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.7 секунд
+2025-11-13 20:08:40,461 - src.tests.compression_benchmark - INFO - Результаты сохранены в: results/compression_results_20251113_200840.csv
+2025-11-13 20:08:40,471 - src.tests.compression_benchmark - INFO - Форматированный CSV сохранен в: results/compression_benchmark_20251113_200840.csv
+2025-11-13 20:14:55,690 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:14:55,710 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-11-13 20:14:55,723 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-11-13 20:14:55,743 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-11-13 20:14:55,745 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:14:55,745 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-11-13 20:14:55,745 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-11-13 20:14:56,444 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.7 секунд
+2025-11-13 20:14:56,446 - src.tests.compression_benchmark - INFO - Результаты сохранены в: results/compression_results_20251113_201456.csv
+2025-11-13 20:14:56,455 - src.tests.compression_benchmark - INFO - Форматированный CSV сохранен в: results/compression_benchmark_20251113_201456.csv
+2025-11-13 20:15:38,251 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:15:38,267 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-11-13 20:15:38,282 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-11-13 20:15:38,291 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-11-13 20:15:38,297 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:15:38,297 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-11-13 20:15:38,297 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-11-13 20:15:38,991 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.7 секунд
+2025-11-13 20:15:38,993 - src.tests.compression_benchmark - INFO - Результаты сохранены в: results/compression_results_20251113_201538.csv
+2025-11-13 20:15:39,001 - src.tests.compression_benchmark - INFO - Форматированный CSV сохранен в: results/compression_benchmark_20251113_201538.csv
+2025-11-13 20:19:00,861 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:19:00,874 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-11-13 20:19:00,888 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-11-13 20:19:00,902 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-11-13 20:19:00,905 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:19:00,905 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-11-13 20:19:00,906 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-11-13 20:19:01,520 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.6 секунд
+2025-11-13 20:19:01,526 - src.tests.compression_benchmark - INFO - Результаты сохранены в: results/compression_results_20251113_201901.csv
+2025-11-13 20:19:01,531 - src.tests.compression_benchmark - INFO - Форматированный CSV сохранен в: results/compression_benchmark_20251113_201901.csv
+2025-11-13 20:30:16,899 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:30:16,924 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-11-13 20:30:16,942 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-11-13 20:30:16,958 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-11-13 20:30:16,960 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 20:30:16,960 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-11-13 20:30:16,960 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-11-13 20:30:17,562 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.6 секунд
+2025-11-13 22:48:32,654 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 22:48:32,734 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-11-13 22:48:32,823 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-11-13 22:48:32,903 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-11-13 22:48:32,904 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-11-13 22:48:32,904 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-11-13 22:48:32,905 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-11-13 22:48:33,435 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.5 секунд
+2025-12-05 12:52:15,935 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-12-05 12:52:16,208 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-12-05 12:52:16,304 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-12-05 12:52:16,446 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-12-05 12:52:16,447 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-12-05 12:52:16,448 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-12-05 12:52:16,448 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-12-05 12:52:17,034 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.6 секунд
+2025-12-18 15:53:57,058 - src.core.compressor - WARNING - Архиватор gzip не доступен: [WinError 2] Не удается найти указанный файл
+2025-12-18 15:53:57,174 - src.core.compressor - INFO - Обнаружен архиватор: bzip2 - Bzip2 compressor (BWT)
+2025-12-18 15:53:57,476 - src.core.compressor - INFO - Обнаружен архиватор: zstd - Zstandard (Facebook)
+2025-12-18 15:53:57,586 - src.core.compressor - INFO - Обнаружен архиватор: lz4 - LZ4 (очень быстрый)
+2025-12-18 15:53:57,588 - src.core.compressor - WARNING - Архиватор brotli не доступен: [WinError 2] Не удается найти указанный файл
+2025-12-18 15:53:57,589 - src.core.compressor - INFO - Инициализация завершена. Доступные архиваторы: bzip2, zstd, lz4
+2025-12-18 15:53:57,590 - src.tests.compression_benchmark - INFO - Запуск бенчмарка: 20 паттернов, 3 архиваторов
+2025-12-18 15:53:58,372 - src.tests.compression_benchmark - INFO - Бенчмарк завершен за 0.8 секунд

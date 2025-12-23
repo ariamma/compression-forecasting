@@ -1,0 +1,7 @@
+# requirements.txt
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.5.0
+scikit-learn>=1.0.0
+statsmodels>=0.13.0
+yfinance>=0.2.18

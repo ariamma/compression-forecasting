@@ -1,0 +1,16 @@
+compression_forecasting/
+├── main.py                     есть
+├── requirements.txt            есть
+└── src/
+    ├── __init__.py             нет
+    ├── core/
+    │   ├── __init__.py         нет
+    │   ├── compressor.py       есть
+    │   ├── predictor.py        есть
+    │   └── quantizer.py        есть
+    ├── data/
+    │   ├── __init__.py         нет
+    │   └── loader.py           есть
+    └── utils/
+        ├── __init__.py         нет
+        └── metrics.py          есть
